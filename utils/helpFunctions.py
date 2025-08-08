@@ -22,15 +22,15 @@ import itertools
 from itertools import chain
 import random
 import trino
-import mysql.connector
+#import mysql.connector
 import pymysql
 
-import slack
-from slack import WebClient
+#import slack
+#from slack import WebClient
 from ssl import SSLContext
 import json
 
-general_dir = os.getcwd()[0:os.getcwd().find('supplygrowth-growthpedia')+len('supplygrowth-growthpedia')]
+general_dir = os.getcwd()[0:os.getcwd().find('supplygrowth-wbr')+len('supplygrowth-wbr')]
 local_cred_dir = os.path.join(general_dir, 'Credentials')
 sys.path.insert(0, local_cred_dir)
 
