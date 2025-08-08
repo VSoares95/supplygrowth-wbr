@@ -1,0 +1,14 @@
+Credentials
+.idea 
+.DS_Store
+fleet-gap-forecast/results
+FSP_Global/results
+__pycache__
+Tests/results
+local_data
+jenkins-scripts/rto-special-days-project/results
+virtual-env
+*.csv
+p-venv
+ideal-couriers.ipynb
+analyses/20230724-slot-ideal-couriers/ideal-couriers.ipynb
