@@ -21,21 +21,21 @@ pipeline {
     }
     stage('Execution') {
       steps {
-       sh("source run-env/bin/activate && python3 app/Jenkins/getSecrets.py 'python3 app/main.py'")
+       sh("source run-env/bin/activate && python3 app/Jenkins/getSecrets.py 'python3 app/main_wbr.py'")
       }
     }
   }
   post {
     failure {
         slackSend(
-           channel: '#growthdashbord',
+           channel: '#alarms_automations',
            message: "JOB FAILING : ${env.JOB_NAME} ${env.BUILD_NUMBER} (<${env.BUILD_URL}|Open>)",
            color: "danger"
         )
     }
     success {
         slackSend(
-           channel: '#growthdashbord',
+           channel: '#alarms_automations',
            message: "JOB RUN SUCCESSFULLY : ${env.JOB_NAME} ${env.BUILD_NUMBER} (<${env.BUILD_URL}|Open>)",
            color: "good"
         )
